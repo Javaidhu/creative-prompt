@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+pytest
+httpx
+google-generativeai
+python-dotenv
+pytest-mock
+pytest-asyncio
